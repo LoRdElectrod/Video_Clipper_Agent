@@ -1,0 +1,10 @@
+.videotask/
+videotask/
+.venv/
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+decision_log.json
+demo/output_clip*.mp4
